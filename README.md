@@ -34,9 +34,9 @@ The proposed model extends Mamba-UNet with two architectural components:
 
 The hybrid architecture has **22.7M parameters**. The Hybrid-clDice configuration combines this architecture with the objective:
 
-\[
+$$
 L = 0.5L_{\mathrm{CE}} + 0.5L_{\mathrm{Dice}} + 0.5L_{\mathrm{clDice}} + L_{\mathrm{Siamese}}
-\]
+$$
 
 The Siamese term enforces consistency between predictions for an image and a rotated or mirrored view of that image.
 
