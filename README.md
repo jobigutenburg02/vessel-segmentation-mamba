@@ -8,7 +8,7 @@ A deep-learning project for segmenting coronary arteries in X-ray angiograms usi
 - Implemented **Direction-Gated Continuous Scanning (DGCS)** using horizontal, vertical and diagonal continuous scan paths, with learned direction-wise weights to aggregate scan features.
 - Added topology-aware training with **soft clDice loss** and Siamese consistency to encourage connected vessel predictions and improve robustness to rotated and mirrored inputs.
 - Conducted a controlled experiment campaign of **34 model configurations**, including U-Net and Mamba-UNet baselines, architecture/loss ablations and training-setting comparisons.
-- Evaluated on the **DCA1 coronary angiography dataset** (134 images; fixed split of 85 training, 19 validation and 30 test images).
+- Evaluated on the **[DCA1 coronary angiography dataset](http://personal.cimat.mx:8181/~ivan.cruz/DB_Angiograms_files/DB_Angiograms_134.zip)** (134 images; fixed split of 85 training, 19 validation and 30 test images).
 
 ## Key results
 
@@ -42,7 +42,7 @@ The Siamese term enforces consistency between predictions for an image and a rot
 
 ## Dataset and evaluation
 
-- **Dataset:** DCA1, containing grayscale X-ray coronary angiograms and expert vessel masks.
+- **Dataset:** [DCA1](http://personal.cimat.mx:8181/~ivan.cruz/DB_Angiograms_files/DB_Angiograms_134.zip), containing grayscale X-ray coronary angiograms and expert vessel masks.
 - **Image size:** 300 × 300 pixels; images are zero-padded to 320 × 320 for model input and cropped back after inference.
 - **Split:** 85 training, 19 validation and 30 test images. The same split is used across all configurations.
 - **Pre-processing:** Pixel intensities are scaled to [0, 1]. The grayscale channel is repeated three times for Mamba models using RGB-pretrained patch embeddings.
